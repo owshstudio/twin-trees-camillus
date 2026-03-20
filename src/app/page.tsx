@@ -39,7 +39,7 @@ function Hero() {
           </a>
           <Link
             href="/menu"
-            className="border-2 border-cream/30 hover:border-gold text-cream px-10 py-4 rounded text-lg font-semibold transition-all hover:text-gold"
+            className="border-2 border-cream/70 hover:border-gold text-cream px-10 py-4 rounded text-lg font-semibold transition-all hover:text-gold bg-black/20"
           >
             View Full Menu
           </Link>
