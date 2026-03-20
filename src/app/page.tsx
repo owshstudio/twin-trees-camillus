@@ -18,7 +18,7 @@ function Hero() {
         <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-cream mb-2 tracking-tight font-[family-name:var(--font-heading)]">
           Twin Trees
         </h1>
-        <p className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-gold font-bold mb-4 font-[family-name:var(--font-heading)]" style={{ textShadow: "0 2px 16px rgba(0,0,0,0.8), 0 0 40px rgba(0,0,0,0.5)" }}>
+        <p className="text-3xl sm:text-4xl md:text-5xl text-gold font-bold mb-4 font-[family-name:var(--font-heading)]" style={{ textShadow: "0 2px 16px rgba(0,0,0,0.8), 0 0 40px rgba(0,0,0,0.5)" }}>
           Camillus
         </p>
         <p className="text-xl sm:text-2xl text-cream/80 mb-6 max-w-xl mx-auto tracking-wide">

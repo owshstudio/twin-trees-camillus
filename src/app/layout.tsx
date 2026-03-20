@@ -196,7 +196,8 @@ function Navigation() {
               <span className="text-xl font-bold text-cream tracking-wide font-[family-name:var(--font-heading)]">
                 Twin Trees
               </span>
-              <span className="text-xl text-gold font-bold ml-1 font-[family-name:var(--font-heading)]">
+              <span className="text-xl text-cream/40 font-light mx-2">|</span>
+              <span className="text-xl text-gold font-bold font-[family-name:var(--font-heading)]">
                 Camillus
               </span>
             </div>
